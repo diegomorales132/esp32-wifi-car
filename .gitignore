@@ -1,0 +1,13 @@
+# Arduino / PlatformIO build output
+build/
+.pio/
+*.bin
+*.elf
+# Local secrets (keep real WiFi credentials out of git)
+secrets.h
+arduino_secrets.h
+# OS / editor
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
